@@ -47,3 +47,14 @@ footer{padding-top:24px;border-top:1px solid var(--charcoal);font-size:14px}
  footer{font-size:14px}
 }
 @media print{.page{max-width:none;padding:24px}.contact{background:none;color:var(--charcoal);border:1px solid var(--charcoal)}.skip-link{display:none}}
+
+.legal{padding-block:48px;max-width:760px}
+.legal h1{font-size:40px}
+.legal h2{font-size:22px;margin-top:40px;margin-bottom:8px;max-width:none}
+.legal p,.legal li{font-size:17px;line-height:1.6}
+.legal p+p{margin-top:12px}
+.legal ul{margin:8px 0 0;padding-left:24px}
+.legal li{margin-top:6px}
+.legal .updated{font-family:'IBM Plex Mono',monospace;font-size:13px;margin-top:12px;margin-bottom:24px}
+footer a{text-underline-offset:3px}
+@media(max-width:640px){.legal{padding-block:32px}.legal h1{font-size:34px}}
