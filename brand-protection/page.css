@@ -1,0 +1,241 @@
+/* Page styles for /brand-protection/. Shared chrome lives in assets/styles.css. */
+
+.bp .masthead a {
+  display: inline-block;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.bp h2 {
+  max-width: none;
+}
+
+.bp h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.bp .kicker {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.bp .hero .positioning + .positioning {
+  margin-top: 16px;
+}
+
+.bp .keep {
+  white-space: nowrap;
+}
+
+.bp .block {
+  border-top: 1px solid var(--charcoal);
+  padding-block: 48px;
+}
+
+.bp .asof {
+  margin-top: 8px;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bp .figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 48px;
+  margin-top: 32px;
+  list-style: none;
+  padding: 0;
+}
+
+.bp .figure-value {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.bp .figure-label {
+  margin-top: 8px;
+  max-width: 16em;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.bp .record-note {
+  margin-top: 32px;
+  max-width: 40rem;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.bp .record-note .num {
+  font-weight: 600;
+}
+
+.bp .results,
+.bp .steps {
+  margin-top: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+.bp .result,
+.bp .step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  gap: 12px 48px;
+  align-items: start;
+  padding-block: 32px;
+  border-top: 1px solid var(--charcoal);
+}
+
+.bp .category {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.bp .score {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.bp .detail,
+.bp .step p {
+  margin-top: 8px;
+  max-width: 40rem;
+  font-size: 18px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.bp .step p {
+  margin-top: 0;
+}
+
+.bp .domains {
+  display: grid;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.bp .domain {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.bp .step-title {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+}
+
+.bp .step-num {
+  flex: none;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.bp .step-num::before {
+  content: counter(step, decimal-leading-zero);
+}
+
+.bp .steps {
+  counter-reset: step;
+}
+
+.bp .step {
+  counter-increment: step;
+}
+
+.bp .offer {
+  position: relative;
+  padding-block: 64px;
+}
+
+.bp .offer::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -1px;
+  width: 48px;
+  height: 1px;
+  background: var(--orange);
+  border-left: 4px solid var(--ivory);
+}
+
+.bp .offer h2 {
+  max-width: 14em;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.bp .offer .lede {
+  max-width: 36rem;
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.bp .who {
+  margin-top: 32px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.bp .who a {
+  text-underline-offset: 3px;
+}
+
+.bp .who a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 800px) {
+  .bp .figures {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bp h1 {
+    max-width: none;
+  }
+
+  .bp .block {
+    padding-block: 32px;
+  }
+
+  .bp .figure-value {
+    font-size: 40px;
+  }
+
+  .bp .result,
+  .bp .step {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-block: 24px;
+  }
+
+  .bp .offer {
+    padding-block: 48px;
+  }
+
+  .bp .offer h2 {
+    font-size: 28px;
+  }
+}
