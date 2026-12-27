@@ -178,8 +178,9 @@ h2{font-family:var(--slab);font-weight:600;font-size:38px;line-height:1.2;max-wi
 .foot nav{display:flex;flex-wrap:wrap;gap:0 28px}
 .foot a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}
 
-/* ---------- client statement (Zpacks) ---------- */
-.statement{margin-top:32px;border-left:3px solid var(--stamp);padding:4px 0 4px 28px;max-width:880px}
+/* ---------- client statements ---------- */
+.statements{margin-top:32px;display:grid;gap:36px;max-width:880px}
+.statement{border-left:3px solid var(--stamp);padding:4px 0 4px 28px}
 .statement blockquote{margin:0;font-family:var(--slab);font-weight:600;font-size:26px;line-height:1.4;color:var(--ink)}
 .statement figcaption{margin-top:16px;font-family:var(--mono);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .statement figcaption a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
@@ -291,7 +292,8 @@ h2{font-family:var(--slab);font-weight:600;font-size:38px;line-height:1.2;max-wi
   .carbon{padding:20px 18px}
   .carbon .btn{width:100%;font-size:16px;padding:14px 16px}
 
-  .statement{margin-top:24px;padding-left:18px}
+  .statements{margin-top:24px;gap:28px}
+  .statement{padding-left:18px}
   .statement blockquote{font-size:20px}
   .statement figcaption{font-size:12.5px}
   .foot{padding:10px 16px 12px var(--gut);flex-direction:column;align-items:flex-start;gap:0}
@@ -391,14 +393,20 @@ h2{font-family:var(--slab);font-weight:600;font-size:38px;line-height:1.2;max-wi
       </section>
 
 
-      <!-- CLIENT STATEMENT -->
+      <!-- CLIENT STATEMENTS -->
       <section class="section" id="clients" aria-labelledby="client-h">
-        <span class="ex">Client statement</span>
-        <h2 id="client-h">From a brand we protect.</h2>
-        <figure class="statement">
-          <blockquote><p>&ldquo;Within two weeks, Ratchet identified and took down several scam websites that had cloned our site. Ratchet is very responsive and effective.&rdquo;</p></blockquote>
-          <figcaption><a href="https://zpacks.com" rel="noopener">Zpacks</a> &middot; Joe Valesko, founder</figcaption>
-        </figure>
+        <span class="ex">Client statements</span>
+        <h2 id="client-h">From brands we protect.</h2>
+        <div class="statements">
+          <figure class="statement">
+            <blockquote><p>&ldquo;Within two weeks, Ratchet identified and took down several scam websites that had cloned our site. Ratchet is very responsive and effective.&rdquo;</p></blockquote>
+            <figcaption><a href="https://zpacks.com" rel="noopener">Zpacks</a> &middot; Joe Valesko, founder</figcaption>
+          </figure>
+          <figure class="statement">
+            <blockquote><p>&ldquo;Ratchet Partners found a fake Thread store before we even knew about it. Then they found four more. They handled the reports, got all five taken down, and kept us in the loop the whole way.&rdquo;</p></blockquote>
+            <figcaption><a href="https://threadwallets.com" rel="noopener">Thread Wallets</a> &middot; Colby Bauer, Co-founder and CEO</figcaption>
+          </figure>
+        </div>
       </section>
 
       <!-- PROCEDURE -->
